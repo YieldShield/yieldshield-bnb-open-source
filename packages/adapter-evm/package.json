@@ -24,7 +24,7 @@
   },
   "dependencies": {
     "@tanstack/react-query": "^5.90.11",
-    "@wagmi/core": "^3.6.9",
+    "@wagmi/core": "^3.6.10",
     "@yieldshield/core": "*",
     "viem": "^2.58.2",
     "wagmi": "^3.7.7"
