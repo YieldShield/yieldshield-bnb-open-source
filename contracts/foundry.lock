@@ -6,7 +6,7 @@
     "rev": "d98b8f438d6c2b9d368d1220448b8519f733d371"
   },
   "lib/openzeppelin-contracts-upgradeable": {
-    "rev": "a5755c5fc72f19b94c07166cf306833c2e7637cb"
+    "rev": "0adfb6fa203ae2d1cbfdd2a3651bcae653bcc7df"
   },
   "lib/solidity-bytes-utils": {
     "tag": {
