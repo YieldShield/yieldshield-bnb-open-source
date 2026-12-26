@@ -27,7 +27,7 @@
     "@wagmi/core": "^3.6.10",
     "@yieldshield/core": "*",
     "viem": "^2.58.13",
-    "wagmi": "^3.7.7"
+    "wagmi": "^3.7.12"
   },
   "peerDependencies": {
     "react": "^18.3.1 || ^19.3.0"
