@@ -44,7 +44,7 @@
     "@solana-program/token": "^0.18.0",
     "@solana-program/token-2022": "^0.21.0",
     "@solana/kit": "^8.6.0",
-    "viem": "^2.58.13"
+    "viem": "^2.58.15"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
